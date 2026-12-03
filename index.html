@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>洛阳理工学院 · Campus Hub 校园数字空间</title>
+<meta name="description" content="Campus Hub 是洛阳理工学院开元校区的校园数字空间：五个悬浮面板分别进入校园服务、生活推荐、事务指南、智能助手与个人中心。不用登录，打开就能用。">
+<meta name="theme-color" content="#160D09">
+<link rel="preload" as="image" href="assets/gate-cover.jpg">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" type="image/png" href="assets/logo-lit.png">
+</head>
+<body class="space-page">
+
+<a class="skip" href="#spaceWorld">跳到空间面板</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-enter" viewBox="0 0 24 24"><path d="M4 12h11M11 7l5 5-5 5"/><path d="M19 5v14"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9.3A4 4 0 0 1 12 8a4 4 0 0 1 7 2.7C19 15.6 12 20 12 20z"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.9 4.8L19 9.7l-4.3 3 .6 5.2-3.3-2.1-3.3 2.1.6-5.2L5 9.7l5.1-1.9z"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.4" r="3.6"/><path d="M4.8 20.4c.6-3.6 3.6-5.8 7.2-5.8s6.6 2.2 7.2 5.8"/></symbol>
+</defs></svg>
+
+<div class="space" id="space">
+
+  <!-- 顶栏 -->
+  <header class="sp-nav">
+    <a class="brand sp-brand" href="#spaceWorld" aria-label="洛阳理工学院 · Campus Hub 校园数字空间">
+      <img class="brand-logo" src="assets/logo-lit.png" alt="洛阳理工学院校徽" width="46" height="46" decoding="async">
+      <span class="brand-txt">
+        <b>洛阳理工学院</b>
+        <span class="brand-sub"><span class="brand-en">CAMPUS<em>HUB</em></span><i>校园生活服务中心</i></span>
+      </span>
+    </a>
+
+    <div class="sp-nav-r">
+      <span class="sp-chip"><i></i>SPATIAL INTERFACE</span>
+      <a class="sp-enter" href="home.html">
+        直接进入
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- 空间舞台 -->
+  <div class="sp-stage" id="spStage">
+    <div class="sp-world" id="spWorld">
+
+      <!-- 01 校园服务 · 左上 -->
+      <a class="sp" href="home.html#services" style="--x:15.4%;--y:27.8%;--dz:46px;--ry:19deg;--rx:5deg" data-sp>
+        <span class="sp-tools">
+          <span class="sp-idx">01</span>
+          <span class="sp-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-grid"/></svg></span>
+        </span>
+        <b>校园服务</b>
+        <span class="sp-sub">维修 · 招领</span>
+        <span class="sp-meta">5 项在线服务</span>
+        <span class="sp-more">进入<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+
+      <!-- 02 生活推荐 · 右上 -->
+      <a class="sp" href="home.html#life" style="--x:84.6%;--y:27.8%;--dz:58px;--ry:-17deg;--rx:-4deg" data-sp>
+        <span class="sp-tools">
+          <span class="sp-idx">02</span>
+          <span class="sp-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg></span>
+        </span>
+        <b>生活推荐</b>
+        <span class="sp-sub">自习 · 美食</span>
+        <span class="sp-meta">4 类图文指南</span>
+        <span class="sp-more">进入<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+
+      <!-- 03 事务指南 · 左下 -->
+      <a class="sp" href="home.html#guide" style="--x:15.4%;--y:71.6%;--dz:6px;--ry:14deg;--rx:-5deg" data-sp>
+        <span class="sp-tools">
+          <span class="sp-idx">03</span>
+          <span class="sp-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-doc"/></svg></span>
+        </span>
+        <b>事务指南</b>
+        <span class="sp-sub">办事 · 待办</span>
+        <span class="sp-meta">4 项高频流程</span>
+        <span class="sp-more">进入<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+
+      <!-- 04 智能助手 · 底部悬浮 dock -->
+      <a class="sp sp-dock sp-glow" href="home.html#assistant" style="--x:50%;--y:87.4%;--dz:40px" data-sp>
+        <span class="sp-idx">04</span>
+        <span class="sp-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spark"/></svg></span>
+        <span class="sp-dock-txt">
+          <b>智能助手</b>
+          <em>说一句「宿舍灯不亮了」，直接跳到对应功能</em>
+        </span>
+        <span class="sp-more">进入<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+
+      <!-- 05 个人中心 · 右下 -->
+      <a class="sp sp-profile" href="home.html#profile" style="--x:84.6%;--y:71.6%;--dz:22px;--ry:-15deg;--rx:4deg" data-sp>
+        <span class="sp-tools">
+          <span class="sp-idx">05</span>
+          <span class="sp-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-user"/></svg></span>
+        </span>
+        <b>个人中心</b>
+        <span class="sp-sub">收藏 · 记录</span>
+        <span class="sp-meta">本机留存</span>
+        <span class="sp-more">进入<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+
+      <!-- 中央主面板 -->
+      <a class="sp sp-main" href="home.html" style="--x:50%;--y:50.4%;--dz:130px;--ry:-3deg;--rx:0deg" data-sp>
+        <span class="sp-main-tag">MAIN PANEL</span>
+        <h1>校园数字空间</h1>
+        <span class="sp-main-en">EXPLORE YOUR CAMPUS LIFE</span>
+        <span class="sp-main-line" aria-hidden="true"></span>
+        <span class="sp-main-obj">生活服务中心<em>一站式校园数字生活平台</em></span>
+        <span class="sp-main-foot">
+          <span class="sp-nums">
+            <i><b>5</b>项服务</i>
+            <i><b>4</b>类指南</i>
+            <i><b>4</b>项流程</i>
+          </span>
+          <span class="sp-go">进入空间<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-enter"/></svg></span>
+        </span>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- 底栏 -->
+  <footer class="sp-foot">
+    <span class="sp-hint">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spark"/></svg>
+      移动鼠标，面板会跟着视差偏移 · 点击任一面板进入对应页面
+    </span>
+    <span class="sp-mark">CAMPUS HUB · SPATIAL INTERFACE · 学生参赛作品</span>
+  </footer>
+
+</div>
+
+<script>
+(function () {
+  var world = document.getElementById('spWorld');
+  var stage = document.getElementById('spStage');
+  var body = document.body;
+  var panels = [].slice.call(document.querySelectorAll('.sp'));
+  var leaving = false;
+
+  /* ---- 1. 视差：鼠标移动时整个世界轻微旋转，深度不同的面板位移不同 ---- */
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine = window.matchMedia && window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+
+  if (!reduce && fine && world) {
+    var tx = 0, ty = 0, cx = 0, cy = 0, raf = null;
+
+    var tick = function () {
+      cx += (tx - cx) * 0.07;
+      cy += (ty - cy) * 0.07;
+      world.style.transform = 'rotateY(' + (cx * 5.2).toFixed(2) + 'deg) rotateX(' + (cy * -4.2).toFixed(2) + 'deg)';
+      raf = (Math.abs(tx - cx) > 0.0004 || Math.abs(ty - cy) > 0.0004) ? requestAnimationFrame(tick) : null;
+    };
+
+    document.addEventListener('mousemove', function (e) {
+      tx = e.clientX / window.innerWidth - 0.5;
+      ty = e.clientY / window.innerHeight - 0.5;
+      if (!raf) raf = requestAnimationFrame(tick);
+    }, { passive: true });
+
+    document.addEventListener('mouseleave', function () {
+      tx = 0; ty = 0;
+      if (!raf) raf = requestAnimationFrame(tick);
+    });
+  }
+
+  /* ---- 2. 点击：面板前推放大，其余后退淡出，再跳转 ---- */
+  panels.forEach(function (p) {
+    p.addEventListener('click', function (e) {
+      if (leaving) { e.preventDefault(); return; }
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+
+      var href = p.getAttribute('href');
+      if (!href) return;
+
+      e.preventDefault();
+      leaving = true;
+
+      panels.forEach(function (o) { if (o !== p) o.classList.add('sp-away'); });
+      p.classList.add('sp-zoom');
+      body.classList.add('sp-entering');
+
+      setTimeout(function () { window.location.href = href; }, 540);
+    });
+  });
+  window.addEventListener('pageshow', function () {
+    leaving = false;
+    body.classList.remove('sp-entering');
+    panels.forEach(function (p) { p.classList.remove('sp-away', 'sp-zoom'); });
+  });
+
+  /* ---- 3. 键盘：左右切换焦点面板（无障碍） ---- */
+  if (stage) {
+    stage.addEventListener('keydown', function (e) {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      var i = panels.indexOf(document.activeElement);
+      if (i < 0) return;
+      e.preventDefault();
+      var n = (i + (e.key === 'ArrowRight' ? 1 : panels.length - 1)) % panels.length;
+      panels[n].focus();
+    });
+  }
+})();
+</script>
+
+</body>
+</html>

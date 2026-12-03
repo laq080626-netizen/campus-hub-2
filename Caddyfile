@@ -1,0 +1,19 @@
+# 用 Caddy 直接托管（自动申请 HTTPS 证书）
+# 用法: caddy run --config Caddyfile
+# 换成自己的域名后，Caddy 会自动去 Let's Encrypt 申请证书
+{$DOMAIN:localhost} {
+	root * .
+	encode zstd gzip
+
+	# 图片和字体长缓存，HTML 短缓存，改版后能立刻生效
+	@static path /assets/*
+	header @static Cache-Control "public, max-age=31536000, immutable"
+	header Cache-Control "public, max-age=600"
+
+	header {
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+	}
+
+	file_server
+}
