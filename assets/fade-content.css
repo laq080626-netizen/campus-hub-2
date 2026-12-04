@@ -1,0 +1,14 @@
+/* ==========================================================================
+   FadeContent —— 首屏/滚动淡入（配合 assets/fade-content.js）
+   仅负责「首帧隐藏」的兜底，真正的透明度与模糊由 JS 逐帧写入。
+   html.fc-js 由 <head> 里的一行内联脚本加上，JS 跑起来后立即移除；
+   万一脚本没加载，2.6 秒后也会自动解除，内容不会永久不见。
+   ========================================================================== */
+
+html.fc-js [data-fade] { opacity: 0; }
+
+/* 减少动态效果：直接呈现，不做任何过渡 */
+@media (prefers-reduced-motion: reduce) {
+  html.fc-js [data-fade] { opacity: 1; }
+  [data-fade] { filter: none !important; transform: none !important; }
+}

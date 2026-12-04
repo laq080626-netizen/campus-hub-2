@@ -5,8 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>校园服务中心 · 洛阳理工学院 Campus Hub</title>
 <meta name="description" content="Campus Hub 是面向在校大学生的校园生活服务中心演示原型：宿舍报修、失物招领、自习空间与校园美食推荐、事务办理指南，以及可对话的智能校园助手，一个页面解决校园日常。">
-<meta name="theme-color" content="#E9F2FB">
+<meta name="theme-color" content="#EEF7FF">
 <link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/sky.css">
+<link rel="stylesheet" href="assets/tech-text.css">
 <link rel="icon" type="image/png" href="assets/logo-lit.png">
 </head>
 <body>
@@ -139,7 +141,7 @@
     <div class="wrap">
       <div class="sec-head rv">
         <span class="kicker">Campus Services</span>
-        <h2>校园服务中心<small>解决最常遇到的生活问题</small></h2>
+        <h2><span class="tt" data-tt>校园服务中心</span><small>解决最常遇到的生活问题</small></h2>
         <p>五个入口，每个都能真的点进去操作——不是摆设的按钮，而是一套能跑起来的流程。</p>
       </div>
 
@@ -600,6 +602,7 @@
 <div class="toast-wrap" id="toastWrap" aria-live="polite" aria-atomic="false"></div>
 
 <script src="assets/app.js" defer></script>
+<script src="assets/tech-text.js" defer></script>
 <script>
 /* ============================================================
    空间门户 → 独立页面路由

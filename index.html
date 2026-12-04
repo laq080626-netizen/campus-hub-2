@@ -1,212 +1,379 @@
 <!DOCTYPE html>
-<html lang="zh-CN" class="no-js">
+<html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>洛阳理工学院 · Campus Hub 校园数字空间</title>
-<meta name="description" content="Campus Hub 是洛阳理工学院开元校区的校园数字空间：五个悬浮面板分别进入校园服务、生活推荐、事务指南、智能助手与个人中心。不用登录，打开就能用。">
-<meta name="theme-color" content="#160D09">
-<link rel="preload" as="image" href="assets/gate-cover.jpg">
-<link rel="stylesheet" href="assets/style.css">
+<title>Campus Hub · 洛阳理工学院校园生活服务中心</title>
+<meta name="description" content="洛阳理工学院开元校区的校园数字门户：宿舍报修、失物招领、图书馆、校园美食、快递查询，以及一个能听懂人话的校园助手。不用登录，打开就能用。">
+<meta name="theme-color" content="#EEF7FF">
 <link rel="icon" type="image/png" href="assets/logo-lit.png">
+<link rel="stylesheet" href="assets/landing.css">
+<link rel="stylesheet" href="assets/fade-content.css">
+<script>document.documentElement.className += ' fc-js';setTimeout(function () { document.documentElement.classList.remove('fc-js'); }, 2600);</script>
 </head>
-<body class="space-page">
+<body>
 
-<a class="skip" href="#spaceWorld">跳到空间面板</a>
+<a class="skip" href="#main">跳到主要内容</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
 <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-<symbol id="i-enter" viewBox="0 0 24 24"><path d="M4 12h11M11 7l5 5-5 5"/><path d="M19 5v14"/></symbol>
-<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></symbol>
-<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9.3A4 4 0 0 1 12 8a4 4 0 0 1 7 2.7C19 15.6 12 20 12 20z"/></symbol>
-<symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
 <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.9 4.8L19 9.7l-4.3 3 .6 5.2-3.3-2.1-3.3 2.1.6-5.2L5 9.7l5.1-1.9z"/></symbol>
-<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.4" r="3.6"/><path d="M4.8 20.4c.6-3.6 3.6-5.8 7.2-5.8s6.6 2.2 7.2 5.8"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></symbol>
+<symbol id="i-empty" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="3"/><path d="M8 10h8M8 14h5"/></symbol>
 </defs></svg>
 
-<div class="space" id="space">
-
-  <!-- 顶栏 -->
-  <header class="sp-nav">
-    <a class="brand sp-brand" href="#spaceWorld" aria-label="洛阳理工学院 · Campus Hub 校园数字空间">
-      <img class="brand-logo" src="assets/logo-lit.png" alt="洛阳理工学院校徽" width="46" height="46" decoding="async">
+<!-- ==================== 顶栏 ==================== -->
+<header class="site-nav" id="siteNav">
+  <div class="nav-in">
+    <a class="brand" href="index.html" aria-label="洛阳理工学院 Campus Hub 首页">
+      <img src="assets/logo-lit.png" alt="洛阳理工学院校徽" width="34" height="34" decoding="async">
       <span class="brand-txt">
         <b>洛阳理工学院</b>
-        <span class="brand-sub"><span class="brand-en">CAMPUS<em>HUB</em></span><i>校园生活服务中心</i></span>
+        <span>Campus Hub</span>
       </span>
     </a>
 
-    <div class="sp-nav-r">
-      <span class="sp-chip"><i></i>SPATIAL INTERFACE</span>
-      <a class="sp-enter" href="home.html">
-        直接进入
+    <nav class="nav-mid" aria-label="主导航">
+      <a href="home.html#services">校园服务</a>
+      <a href="home.html#life">生活指南</a>
+      <a href="home.html#guide">事务指南</a>
+      <a href="home.html#assistant">智能助手</a>
+    </nav>
+
+    <div class="nav-right">
+      <span class="pct" id="pct" aria-hidden="true">0%</span>
+      <a class="btn btn-sm btn-solid" href="home.html">
+        进入空间
         <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
       </a>
     </div>
-  </header>
+  </div>
+</header>
 
-  <!-- 空间舞台 -->
-  <div class="sp-stage" id="spStage">
-    <div class="sp-world" id="spWorld">
+<main id="main">
 
-      <!-- 01 校园服务 · 左上 -->
-      <a class="sp" href="home.html#services" style="--x:15.4%;--y:27.8%;--dz:46px;--ry:19deg;--rx:5deg" data-sp>
-        <span class="sp-tools">
-          <span class="sp-idx">01</span>
-          <span class="sp-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-grid"/></svg></span>
-        </span>
-        <b>校园服务</b>
-        <span class="sp-sub">维修 · 招领</span>
-        <span class="sp-meta">5 项在线服务</span>
-        <span class="sp-more">进入<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+  <!-- ==================== 首屏 ==================== -->
+  <section class="hero">
+    <div class="hero-bg" role="img" aria-label="开元校区东门樱花实景"></div>
+    <div class="hero-in" data-fade data-trigger="mount" data-blur="12" data-duration="1150" data-delay="140" data-stagger="115">
+      <span class="eyebrow">洛阳理工学院 · 开元校区</span>
+      <h1>把校园，<br class="br-m">装进一个页面</h1>
+      <p>报修、找东西、查开放时间、办手续——散在四个群里、三个小程序、两张纸质通知上的事，这里一次说清。</p>
+      <div class="hero-act">
+        <a class="btn btn-solid" href="home.html">
+          进入空间
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="btn btn-line" href="#work">看看能做什么</a>
+      </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true">
+      <span>向下滚动</span>
+      <i></i>
+    </div>
+  </section>
+
+  <!-- ==================== 实景卡 ==================== -->
+  <section class="sec sec-tight" id="work">
+    <div class="wrap">
+      <a class="film-label" href="home.html" data-fade data-blur="8" data-duration="900">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg>
+        校园实景 — 开元校区东门，四月的樱花
       </a>
-
-      <!-- 02 生活推荐 · 右上 -->
-      <a class="sp" href="home.html#life" style="--x:84.6%;--y:27.8%;--dz:58px;--ry:-17deg;--rx:-4deg" data-sp>
-        <span class="sp-tools">
-          <span class="sp-idx">02</span>
-          <span class="sp-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg></span>
+      <a class="film" href="home.html" aria-label="进入校园空间" data-fade data-blur="16" data-duration="1250" data-delay="80">
+        <img src="assets/gate-cover.jpg" alt="开元校区东门与盛开的樱花" loading="lazy" decoding="async">
+        <span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></span>
+        <span class="film-cap">
+          <b>从这里进去，就是校园</b>
+          <span>五类服务 · 随处可见的日常</span>
         </span>
-        <b>生活推荐</b>
-        <span class="sp-sub">自习 · 美食</span>
-        <span class="sp-meta">4 类图文指南</span>
-        <span class="sp-more">进入<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
       </a>
+    </div>
+  </section>
 
-      <!-- 03 事务指南 · 左下 -->
-      <a class="sp" href="home.html#guide" style="--x:15.4%;--y:71.6%;--dz:6px;--ry:14deg;--rx:-5deg" data-sp>
-        <span class="sp-tools">
-          <span class="sp-idx">03</span>
-          <span class="sp-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-doc"/></svg></span>
-        </span>
-        <b>事务指南</b>
-        <span class="sp-sub">办事 · 待办</span>
-        <span class="sp-meta">4 项高频流程</span>
-        <span class="sp-more">进入<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      </a>
+  <!-- ==================== 宣言 ==================== -->
+  <section class="manifesto">
+    <div class="wrap">
+      <p class="big" data-fade data-blur="14" data-duration="1250" data-stagger="150">
+        <span class="dim">麻烦</span><br>
+        <span class="lite">不该占掉</span><br>
+        <span class="dim">一整天</span>
+      </p>
+      <p class="manifesto-note" data-fade data-blur="6" data-duration="1000" data-delay="120">一盏灯不亮、一张卡丢了、一个窗口几点开——这些事都不大，但找对人、找对表、找对时间，往往要耗掉半个下午。我们要做的，只是把它们收进同一个页面。</p>
+    </div>
+  </section>
 
-      <!-- 04 智能助手 · 底部悬浮 dock -->
-      <a class="sp sp-dock sp-glow" href="home.html#assistant" style="--x:50%;--y:87.4%;--dz:40px" data-sp>
-        <span class="sp-idx">04</span>
-        <span class="sp-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spark"/></svg></span>
-        <span class="sp-dock-txt">
-          <b>智能助手</b>
-          <em>说一句「宿舍灯不亮了」，直接跳到对应功能</em>
-        </span>
-        <span class="sp-more">进入<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      </a>
+  <!-- ==================== 五件事 ==================== -->
+  <section class="sec" id="features">
+    <div class="wrap">
+      <div class="sec-head" data-fade data-blur="9" data-duration="1000">
+        <span class="eyebrow">最常遇到的五件事</span>
+        <h2>真正每天用到的，就这五样</h2>
+        <p>不追求功能齐全，只把学生最常跑腿的五件事做实——每一项都能点进去，走完整个流程。</p>
+      </div>
 
-      <!-- 05 个人中心 · 右下 -->
-      <a class="sp sp-profile" href="home.html#profile" style="--x:84.6%;--y:71.6%;--dz:22px;--ry:-15deg;--rx:4deg" data-sp>
-        <span class="sp-tools">
-          <span class="sp-idx">05</span>
-          <span class="sp-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-user"/></svg></span>
-        </span>
-        <b>个人中心</b>
-        <span class="sp-sub">收藏 · 记录</span>
-        <span class="sp-meta">本机留存</span>
-        <span class="sp-more">进入<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-      </a>
+      <div class="rows" data-fade data-blur="8" data-duration="900" data-stagger="90">
+        <div class="row">
+          <span class="row-no">01</span>
+          <div class="row-body">
+            <b>宿舍报修</b>
+            <p>跳闸、漏水、床板松动、门锁坏了。选楼栋和故障类型，提交后立刻生成报修单号，进度随时能查。</p>
+            <em>24 小时响应</em>
+          </div>
+        </div>
+        <div class="row">
+          <span class="row-no">02</span>
+          <div class="row-body">
+            <b>失物招领</b>
+            <p>按物品类型和捡到地点检索，也可以发一条自己的失物信息，让捡到的人先找到你。</p>
+            <em>实时更新</em>
+          </div>
+        </div>
+        <div class="row">
+          <span class="row-no">03</span>
+          <div class="row-body">
+            <b>图书馆与自习</b>
+            <p>开放时段、楼层分区、实时座位余量、借阅与续借规则，去之前先看一眼，免得白跑。</p>
+            <em>07:00 – 22:30</em>
+          </div>
+        </div>
+        <div class="row">
+          <span class="row-no">04</span>
+          <div class="row-body">
+            <b>校园美食</b>
+            <p>子衿、琇苑、璞苑三个餐厅的窗口、价格和错峰时段，哪天不想排队就看这个。</p>
+            <em>人均 ¥8 – 18</em>
+          </div>
+        </div>
+        <div class="row">
+          <span class="row-no">05</span>
+          <div class="row-body">
+            <b>快递查询</b>
+            <p>代收点在哪、几点关门、凭码怎么取。输入单号还能看到流转状态，不用反复刷群消息。</p>
+            <em>凭码取件</em>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-      <!-- 中央主面板 -->
-      <a class="sp sp-main" href="home.html" style="--x:50%;--y:50.4%;--dz:130px;--ry:-3deg;--rx:0deg" data-sp>
-        <span class="sp-main-tag">MAIN PANEL</span>
-        <h1>校园数字空间</h1>
-        <span class="sp-main-en">EXPLORE YOUR CAMPUS LIFE</span>
-        <span class="sp-main-line" aria-hidden="true"></span>
-        <span class="sp-main-obj">生活服务中心<em>一站式校园数字生活平台</em></span>
-        <span class="sp-main-foot">
-          <span class="sp-nums">
-            <i><b>5</b>项服务</i>
-            <i><b>4</b>类指南</i>
-            <i><b>4</b>项流程</i>
+  <!-- ==================== 四步 ==================== -->
+  <section class="sec" id="how">
+    <div class="wrap">
+      <div class="sec-head" data-fade data-blur="9" data-duration="1000">
+        <span class="eyebrow">从一句话到办完</span>
+        <h2>不用先学会用，开口就行</h2>
+        <p>校园助手听得懂人话。说清楚发生了什么，它负责找到对应入口、把表单填好一半。</p>
+      </div>
+
+      <div class="steps" data-fade data-blur="7" data-duration="900" data-stagger="95">
+        <div class="step">
+          <span class="step-no">01</span>
+          <b>说一句</b>
+          <p>用平常话描述，比如「宿舍灯不亮了」「饭卡丢了」。</p>
+        </div>
+        <div class="step">
+          <span class="step-no">02</span>
+          <b>自动识别</b>
+          <p>匹配到对应服务和办理入口，不用自己在菜单里翻。</p>
+        </div>
+        <div class="step">
+          <span class="step-no">03</span>
+          <b>填表提交</b>
+          <p>楼栋、类型、联系方式已经预填，改两处就能交。</p>
+        </div>
+        <div class="step">
+          <span class="step-no">04</span>
+          <b>进度可查</b>
+          <p>单号、状态、处理进度都在「我的」里，不用再问人。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 交互演示 ==================== -->
+  <section class="sec" id="demo">
+    <div class="wrap">
+      <div class="sec-head" data-fade data-blur="9" data-duration="1000">
+        <span class="eyebrow">试一下</span>
+        <h2>选一句话，看它怎么接</h2>
+        <p>下面是真实可点的演示，不是截图。选一个场景，右侧会给出它匹配到的功能和该准备的材料。</p>
+      </div>
+
+      <div class="demo-wrap" data-fade data-blur="11" data-duration="1150">
+        <div class="card demo-card">
+          <div class="card-label">
+            <span>New request</span>
+            <span class="dot-live">就绪</span>
+          </div>
+          <h3>遇到什么问题？</h3>
+          <div class="demo-field" id="demoField">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg>
+            <p class="is-empty" id="demoText">比如：宿舍灯不亮了</p>
+          </div>
+
+          <div class="chips" id="chips" role="group" aria-label="示例问题">
+            <button class="chip" type="button" data-q="宿舍灯不亮了">宿舍灯不亮了</button>
+            <button class="chip" type="button" data-q="饭卡丢了">饭卡丢了</button>
+            <button class="chip" type="button" data-q="图书馆几点开门">图书馆几点开门</button>
+            <button class="chip" type="button" data-q="快递到哪了">快递到哪了</button>
+          </div>
+
+          <button class="demo-btn" id="demoGo" type="button" disabled>
+            <svg viewBox="0 0 24 24" style="width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round" aria-hidden="true"><use href="#i-spark"/></svg>
+            帮我找到入口
+          </button>
+        </div>
+
+        <div class="card result" id="resultCard" aria-live="polite">
+          <div class="result-empty" id="resultEmpty">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-empty"/></svg>
+            左侧选一个场景，这里会显示匹配结果。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ==================== 页脚 ==================== -->
+<footer class="site-foot" id="about">
+  <div class="wrap">
+    <div class="foot-top" data-fade data-blur="7" data-duration="950" data-stagger="120">
+      <div class="foot-brand">
+        <a class="brand" href="index.html">
+          <img src="assets/logo-lit.png" alt="洛阳理工学院校徽" width="34" height="34" decoding="async">
+          <span class="brand-txt">
+            <b>洛阳理工学院</b>
+            <span>Campus Hub</span>
           </span>
-          <span class="sp-go">进入空间<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-enter"/></svg></span>
-        </span>
-      </a>
+        </a>
+        <p>开元校区的校园生活服务中心。纯静态网页，不用登录，数据只存在你自己的浏览器里。</p>
+      </div>
 
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>站内</h4>
+          <a href="home.html#services">校园服务</a>
+          <a href="home.html#life">生活指南</a>
+          <a href="home.html#guide">事务指南</a>
+          <a href="home.html#assistant">智能助手</a>
+        </div>
+        <div class="foot-col">
+          <h4>说明</h4>
+          <a href="home.html#profile">我的空间</a>
+          <a href="#features">功能一览</a>
+          <a href="#how">怎么用</a>
+          <a href="#demo">交互演示</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot-bottom" data-fade data-blur="5" data-duration="900" data-delay="80">
+      <span>© 2026 洛阳理工学院 · Campus Hub</span>
+      <span class="made">学生参赛作品 · 站内信息为演示数据，以学校官方发布为准</span>
     </div>
   </div>
+</footer>
 
-  <!-- 底栏 -->
-  <footer class="sp-foot">
-    <span class="sp-hint">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spark"/></svg>
-      移动鼠标，面板会跟着视差偏移 · 点击任一面板进入对应页面
-    </span>
-    <span class="sp-mark">CAMPUS HUB · SPATIAL INTERFACE · 学生参赛作品</span>
-  </footer>
-
-</div>
-
+<script src="assets/fade-content.js"></script>
 <script>
 (function () {
-  var world = document.getElementById('spWorld');
-  var stage = document.getElementById('spStage');
-  var body = document.body;
-  var panels = [].slice.call(document.querySelectorAll('.sp'));
-  var leaving = false;
+  'use strict';
 
-  /* ---- 1. 视差：鼠标移动时整个世界轻微旋转，深度不同的面板位移不同 ---- */
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var fine = window.matchMedia && window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var nav = document.getElementById('siteNav');
+  var pct = document.getElementById('pct');
 
-  if (!reduce && fine && world) {
-    var tx = 0, ty = 0, cx = 0, cy = 0, raf = null;
+  /* ---- 顶栏滚动状态 + 进度百分比 ---- */
+  var ticking = false;
+  function onScroll() {
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    nav.classList.toggle('solid', y > 24);
+    if (pct) pct.textContent = (h > 0 ? Math.min(100, Math.round(y / h * 100)) : 0) + '%';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
+  }, { passive: true });
+  onScroll();
 
-    var tick = function () {
-      cx += (tx - cx) * 0.07;
-      cy += (ty - cy) * 0.07;
-      world.style.transform = 'rotateY(' + (cx * 5.2).toFixed(2) + 'deg) rotateX(' + (cy * -4.2).toFixed(2) + 'deg)';
-      raf = (Math.abs(tx - cx) > 0.0004 || Math.abs(ty - cy) > 0.0004) ? requestAnimationFrame(tick) : null;
-    };
+  /* ---- 进场动画：由 assets/fade-content.js 接管（data-fade） ---- */
 
-    document.addEventListener('mousemove', function (e) {
-      tx = e.clientX / window.innerWidth - 0.5;
-      ty = e.clientY / window.innerHeight - 0.5;
-      if (!raf) raf = requestAnimationFrame(tick);
-    }, { passive: true });
+  /* ---- 交互演示 ---- */
+  var FIELD = {
+    '宿舍灯不亮了': {
+      title: '宿舍报修',
+      desc: '已识别为「照明故障」。需要准备：楼栋号、房间号、故障照片（可选）。提交后生成报修单号，维修进度可在「我的」里查看。',
+      meta: ['24 小时响应', '需填楼栋房号', '可上传照片'],
+      href: 'home.html#services'
+    },
+    '饭卡丢了': {
+      title: '失物招领',
+      desc: '已识别为「校园卡遗失」。建议先挂失再检索：按「卡片」类型和大致地点筛选，也可以发一条失物信息让捡到的人联系你。',
+      meta: ['先挂失', '按地点检索', '可发布信息'],
+      href: 'home.html#services'
+    },
+    '图书馆几点开门': {
+      title: '图书馆与自习',
+      desc: '开放时段 07:00–22:30，考试周会延长。页面里有楼层分区、实时座位余量和借阅规则，去之前先看一眼。',
+      meta: ['07:00–22:30', '座位余量', '借阅规则'],
+      href: 'home.html#services'
+    },
+    '快递到哪了': {
+      title: '快递查询',
+      desc: '输入单号即可查看流转状态，同时给出代收点位置与营业时间。到件后凭取件码领取，代收点晚上九点关门。',
+      meta: ['查流转', '代收点位置', '凭码取件'],
+      href: 'home.html#services'
+    }
+  };
 
-    document.addEventListener('mouseleave', function () {
-      tx = 0; ty = 0;
-      if (!raf) raf = requestAnimationFrame(tick);
+  var chips = document.getElementById('chips');
+  var text = document.getElementById('demoText');
+  var go = document.getElementById('demoGo');
+  var resultCard = document.getElementById('resultCard');
+  var current = null;
+
+  if (chips) {
+    chips.addEventListener('click', function (e) {
+      var btn = e.target.closest('.chip');
+      if (!btn) return;
+      var q = btn.getAttribute('data-q');
+      [].slice.call(chips.querySelectorAll('.chip')).forEach(function (c) {
+        c.classList.toggle('on', c === btn);
+      });
+      current = q;
+      text.textContent = q;
+      text.classList.remove('is-empty');
+      go.disabled = false;
+      renderResult(q);
     });
   }
 
-  /* ---- 2. 点击：面板前推放大，其余后退淡出，再跳转 ---- */
-  panels.forEach(function (p) {
-    p.addEventListener('click', function (e) {
-      if (leaving) { e.preventDefault(); return; }
-      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+  function renderResult(q) {
+    var d = FIELD[q];
+    if (!d) return;
+    resultCard.innerHTML =
+      '<div class="card-label"><span>匹配结果</span><span class="dot-live">已定位</span></div>' +
+      '<div class="result-head">' +
+        '<span class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>' +
+        '一句话 → 一个入口' +
+      '</div>' +
+      '<h4>' + d.title + '</h4>' +
+      '<p>' + d.desc + '</p>' +
+      '<div class="result-meta">' + d.meta.map(function (m) { return '<span>' + m + '</span>'; }).join('') + '</div>' +
+      '<a class="btn btn-solid" href="' + d.href + '">打开这个功能' +
+        '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>';
+  }
 
-      var href = p.getAttribute('href');
-      if (!href) return;
-
-      e.preventDefault();
-      leaving = true;
-
-      panels.forEach(function (o) { if (o !== p) o.classList.add('sp-away'); });
-      p.classList.add('sp-zoom');
-      body.classList.add('sp-entering');
-
-      setTimeout(function () { window.location.href = href; }, 540);
-    });
-  });
-  window.addEventListener('pageshow', function () {
-    leaving = false;
-    body.classList.remove('sp-entering');
-    panels.forEach(function (p) { p.classList.remove('sp-away', 'sp-zoom'); });
-  });
-
-  /* ---- 3. 键盘：左右切换焦点面板（无障碍） ---- */
-  if (stage) {
-    stage.addEventListener('keydown', function (e) {
-      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
-      var i = panels.indexOf(document.activeElement);
-      if (i < 0) return;
-      e.preventDefault();
-      var n = (i + (e.key === 'ArrowRight' ? 1 : panels.length - 1)) % panels.length;
-      panels[n].focus();
+  if (go) {
+    go.addEventListener('click', function () {
+      if (!current) return;
+      var d = FIELD[current];
+      if (d) window.location.href = d.href;
     });
   }
 })();

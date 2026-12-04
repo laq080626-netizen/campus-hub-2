@@ -1,0 +1,40 @@
+/* ============================================================
+   Tech Text · 样式（配合 assets/tech-text.js）
+   只在 .tt 上开启，不影响其他标题
+   ============================================================ */
+
+.tt{
+  --tt-ink:#0b2438;
+  --tt-accent:#0ea5e9;
+  position:relative;
+  display:inline-block;
+  white-space:nowrap;
+  vertical-align:baseline;
+  -webkit-tap-highlight-color:transparent;
+}
+/* JS 建好 SVG 后才把原字透明化：脚本失败时字仍是实心的，不会消失 */
+.tt.tt-on{color:transparent;}
+
+.tt-svg{
+  position:absolute;left:0;top:0;
+  width:100%;height:100%;
+  overflow:visible;
+  pointer-events:none;
+  display:block;
+}
+
+/* 噪点：小方块闪烁 */
+.tt-spk{opacity:0;animation:tt-spk 1.4s ease-in-out infinite;}
+@keyframes tt-spk{
+  0%,100%{opacity:0;}
+  40%,60%{opacity:.85;}
+}
+
+/* 触屏设备没有 hover，去噪点与选框，只保留安静的扫描 */
+@media (hover:none){
+  .tt-spk{display:none;}
+}
+
+@media (prefers-reduced-motion: reduce){
+  .tt-spk{animation:none;display:none;}
+}
